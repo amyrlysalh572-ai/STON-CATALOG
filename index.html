@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>STONE CATALOG | فروشگاه سنگ</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- سربرگ سایت -->
+    <header class="header">
+        <h1>STONE CATALOG</h1>
+        <p>مرجع معرفی و فروش انواع سنگ ساختمانی</p>
+    </header>
+
+    <main>
+
+        <!-- بخش دسته بندی ها -->
+        <section class="categories-section">
+
+            <h2>معرفی محصولات و دسته‌بندی‌ها</h2>
+
+            <button id="categories-btn">
+                مشاهده جزئیات و محصولات
+            </button>
+
+            <div
+                id="categories-container"
+                class="categories-container">
+            </div>
+
+        </section>
+
+        <!-- بخش محصولات -->
+        <section class="products-section">
+
+            <h2 class="main-products-title">
+                محصولات مجموعه
+            </h2>
+
+            <div
+                id="products-container"
+                class="products-container">
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- پنجره نمایش توضیحات محصول -->
+    <div id="product-modal" class="modal">
+
+        <div class="modal-content">
+
+            <button
+                id="modal-close"
+                class="modal-close"
+                aria-label="بستن پنجره">
+                &times;
+            </button>
+
+            <img id="modal-image" src="" alt="تصویر محصول">
+
+            <p id="modal-description"></p>
+
+        </div>
+
+    </div>
+
+    <!-- پایین صفحه -->
+    <footer class="footer">
+        <p>STONE CATALOG - تمامی حقوق محفوظ است.</p>
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

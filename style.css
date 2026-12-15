@@ -1,0 +1,403 @@
+
+/* =========================
+   1. تنظیمات اولیه
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    color: #252525;
+    line-height: 1.8;
+
+    background:
+        linear-gradient(
+            rgba(255, 255, 255, 0.78),
+            rgba(255, 255, 255, 0.78)
+        ),
+        url("images/background.jpg") center center / cover fixed;
+}
+
+
+/* =========================
+   2. سربرگ سایت
+========================= */
+
+.header {
+    background: rgba(30, 30, 30, 0.96);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    border-bottom: 3px solid #b99a61;
+}
+
+.header h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+.header p {
+    color: #d5d0c7;
+    margin-top: 8px;
+}
+
+
+/* =========================
+   3. بخش دسته بندی ها
+========================= */
+
+.categories-section {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.categories-section h2 {
+    margin-bottom: 20px;
+}
+
+
+/* دکمه دسته بندی */
+
+#categories-btn {
+    background: #a88950;
+    color: white;
+    border: 1px solid #92733d;
+    border-radius: 7px;
+    padding: 13px 25px;
+    font-size: 15px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#categories-btn:hover {
+    background: #876a39;
+}
+
+
+/* کادر دسته بندی ها */
+
+.categories-container {
+    display: none;
+    max-width: 650px;
+    margin: 25px auto 0;
+    padding: 25px;
+
+    background: rgba(255, 255, 255, 0.92);
+
+    border: 1px solid rgba(185, 154, 97, 0.4);
+
+    border-radius: 10px;
+
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+
+    text-align: right;
+}
+
+.categories-container.show {
+    display: block;
+}
+
+.categories-container h3 {
+    margin-bottom: 12px;
+}
+
+.categories-container ul {
+    list-style: none;
+}
+
+.categories-container li {
+    padding: 9px;
+    border-bottom: 1px solid #e8dfd0;
+}
+
+
+/* دکمه های انتخاب دسته بندی */
+
+.category-link {
+    background: transparent;
+    border: none;
+    color: #292929;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    padding: 8px;
+    transition: 0.3s;
+}
+
+.category-link:hover {
+    color: #a47738;
+}
+
+
+/* =========================
+   4. بخش محصولات
+========================= */
+
+.products-section {
+    padding: 40px 5%;
+}
+
+.main-products-title {
+    text-align: center;
+    margin-bottom: 45px;
+    font-size: 27px;
+    color: #292929;
+}
+
+
+/* =========================
+   5. دسته بندی محصولات
+========================= */
+
+.stone-category {
+    margin-bottom: 65px;
+    scroll-margin-top: 25px;
+}
+
+
+/* عنوان هر دسته بندی */
+
+.category-title {
+    text-align: right;
+    font-size: 25px;
+    color: #292929;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #b99a61;
+}
+
+
+/* سه محصول در هر ردیف */
+
+.category-products {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* =========================
+   6. کارت محصولات
+========================= */
+
+.product-card {
+    background: rgba(255, 255, 255, 0.9);
+
+    border: 1px solid rgba(185, 154, 97, 0.4);
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================
+   7. تصاویر محصولات
+========================= */
+
+.product-image {
+    width: 100%;
+    height: 230px;
+
+    background: linear-gradient(
+        135deg,
+        #e9e5dc,
+        #d5c9b5
+    );
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================
+   8. اطلاعات محصولات
+========================= */
+
+.product-info {
+    padding: 18px;
+    text-align: right;
+}
+
+.product-info h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    color: #292929;
+}
+
+
+/* گزینه مشاهده توضیحات */
+
+.details-button {
+    background: transparent;
+    border: none;
+    color: #a47738;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 4px 0;
+    border-bottom: 1px solid #b99a61;
+}
+
+.details-button:hover {
+    color: #765725;
+}
+
+
+/* پیام دسته بندی بدون محصول */
+
+.empty-category {
+    color: #777;
+    background: rgba(255, 255, 255, 0.75);
+    padding: 18px;
+    border-radius: 8px;
+}
+
+
+/* =========================
+   9. پنجره توضیحات محصول
+========================= */
+
+.modal {
+    display: none;
+
+    position: fixed;
+
+    z-index: 1000;
+
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.65);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.modal.show {
+    display: flex;
+}
+
+
+/* محتوای پنجره */
+
+.modal-content {
+    position: relative;
+
+    background: white;
+
+    width: 100%;
+
+    max-width: 550px;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+
+    padding-bottom: 25px;
+}
+
+
+/* عکس داخل پنجره */
+
+.modal-content img {
+    display: block;
+
+    width: 100%;
+
+    height: 280px;
+
+    object-fit: cover;
+
+    background: #e9e5dc;
+}
+
+
+/* توضیحات داخل پنجره */
+
+.modal-content p {
+    padding: 22px 25px 0;
+
+    color: #555;
+
+    font-size: 15px;
+
+    text-align: right;
+}
+
+
+/* دکمه بستن پنجره */
+
+.modal-close {
+    position: absolute;
+
+    top: 10px;
+
+    left: 12px;
+
+    width: 35px;
+
+    height: 35px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: rgba(30, 30, 30, 0.8);
+
+    color: white;
+
+    font-size: 25px;
+
+    cursor: pointer;
+
+    z-index: 2;
+}
+
+.modal-close:hover {
+    background: #a47738;
+}
+
+
+/* =========================
+   10. پایین صفحه
+========================= */
+
+.footer {
+    background: rgba(30, 30, 30, 0.96);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 40px;
+
+    border-top: 3px solid #b99a61;
+}
